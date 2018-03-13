@@ -4,7 +4,7 @@
 ## Your home directory
 Your home directory is a place for storing files private to your user. You are provided with 50GB of free home storage by the Office of Information Technology. 
 
-Home directories are located in `/data/gpfs/home/NetID`
+Home directories are located under `/data/gpfs/home`
 
 example:
 `/data/gpfs/home/username`
@@ -14,8 +14,7 @@ example:
 ## Your association directory 
 Your association directory is a place to share files and software with your colleagues. Typically the association directory has a disk quota that was determined by your investment level.
 
-Association directories are located under 
-`/data/gpfs/assoc/`
+Association directories are located under `/data/gpfs/assoc/`
 
 **Please be aware that this data is not backed up.**
 

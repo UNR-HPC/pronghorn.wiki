@@ -1,0 +1,1 @@
+Use the 'sbatch' command to submit a batch script.

@@ -2,8 +2,11 @@
  
 
 ## Your home directory
-Your home directory is a place for storing files private to your user. You are provided with 50GB of free home storage by the Office of Information Technology. Home directories are located in “/data/gpfs/home/<NetID>”
- 
+Your home directory is a place for storing files private to your user. You are provided with 50GB of free home storage by the Office of Information Technology. 
+
+Home directories are located in `/data/gpfs/home/NetID`
+
+example:
 `/data/gpfs/home/username`
 
 **Please be aware that this data is not backed up.**

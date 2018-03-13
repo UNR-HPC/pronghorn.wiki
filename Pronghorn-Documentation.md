@@ -2,4 +2,4 @@ Information about job submission, job management and job monitoring on the Prong
 
 [*Connecting to Pronghorn](https://github.com/UNR-HPC/pronghorn/wiki/Connecting-to-Pronghorn)
 
-[* Working with SLURM](https://github.com/UNR-HPC/pronghorn/wiki/Working-with-SLURM)
+[*Working with SLURM](https://github.com/UNR-HPC/pronghorn/wiki/Working-with-SLURM)

@@ -1,2 +1,28 @@
-Welcome to the pronghorn wiki!
+# Welcome to the Pronghorn wiki!
+
+This wiki has been written to help and get you to to speed on what is Pronghorn and how to use it effectively.
+Pronghorn is a batch processing High Performance Computing (HPC) cluster. As such you will need to evaluate the following:
+
+### Ideal job characteristics for distributed HPC computing
+
+* Your research workflow can be split into independent jobs.
+* Jobs can be run on a single processor, multiple processors, a compute node, or multiple compute nodes.
+* Ideally your code, application, or complete software pipeline is “portable” or containerized.
+
+### Reasons for using a batch processing HPC
+
+* Your computations access or produce large datasets.
+* Your computations need or benefit from parallelism.
+* Your computations needs large numbers of cores simultaneously.
+* Your computations require large amounts of memory.
+* Your computations require a high performance shared filesystem.
+
+###  Poorly suited job characteristics for distributed HPC computing
+
+A batch processing system is not a good solution if:
+
+* You need results immediately after submission (i.e. an interactive environment).
+* Computing resources are accessed through a queue on a batch system and therefore suited for longer processing times, with job durations typically measured in hours, or multiple days.
+
+
 

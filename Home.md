@@ -1,7 +1,6 @@
 # Welcome to the Pronghorn wiki!
 
-This wiki has been written to help and get you to to speed on what is Pronghorn and how to use it effectively.
-Pronghorn is a batch processing High Performance Computing (HPC) cluster. As such you will need to evaluate the following:
+This wiki has been written to help get you to to speed on what Pronghorn is and how to use it effectively. Pronghorn is a batch processing High Performance Computing (HPC) cluster. As such you will need to consider the following:
 
 ### Ideal job characteristics for distributed HPC computing
 

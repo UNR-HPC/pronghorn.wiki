@@ -2,6 +2,11 @@
 
 This wiki has been written to help get you to to speed on what Pronghorn is and how to use it effectively. Pronghorn is a batch processing High Performance Computing (HPC) cluster. As such you will need to consider the following:
 
+### Your skill level
+
+* Using an HPC cluster requires at a minimum an intermediate to advanced understanding of the Linux operating system. 
+
+
 ### Ideal job characteristics for distributed HPC computing
 
 * Your research workflow can be split into independent jobs.
@@ -22,6 +27,5 @@ A batch processing system is not a good solution if:
 
 * You need results immediately after submission (i.e. an interactive environment).
 * Computing resources are accessed through a queue on a batch system and therefore suited for longer processing times, with job durations typically measured in hours, or multiple days.
-
 
 

@@ -5,7 +5,7 @@ This guide has been written to help get you to to speed on what Pronghorn is and
 ### Your skill level
 
 * Using an HPC cluster requires at a minimum an intermediate to advanced understanding of the Linux operating system. 
-
+* The Video section of this guide contains essential Linux training videos which once completed will get you proficient in using the Linux operating system.
 
 ### Ideal job characteristics for distributed HPC computing
 
@@ -27,5 +27,4 @@ A batch processing system is not a good solution if:
 
 * You need results immediately after submission (i.e. an interactive environment).
 * Computing resources are accessed through a queue on a batch system and therefore suited for longer processing times, with job durations typically measured in hours, or multiple days.
-
 

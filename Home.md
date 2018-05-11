@@ -24,7 +24,7 @@ This guide has been written to help get you to to speed on what Pronghorn is and
 
 ###  Poorly suited job characteristics for distributed HPC computing
 
-A batch processing system is not a good solution if:
+A batch processing system is _**not**_ a good solution if:
 
 * You need results immediately after submission (i.e. an interactive environment).
 * Computing resources are accessed through a queue on a batch system and therefore suited for longer processing times, with job durations typically measured in hours, or multiple days.

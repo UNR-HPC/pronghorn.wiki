@@ -7,6 +7,7 @@ This guide has been written to help get you to to speed on what Pronghorn is and
 * Using an HPC cluster requires at a minimum an intermediate to advanced understanding of the Linux operating system. 
 * The Video section of this guide contains essential Linux training videos which once completed will get you proficient in using the Linux operating system.
 
+
 ### Ideal job characteristics for distributed HPC computing
 
 * Your research workflow can be split into independent jobs.

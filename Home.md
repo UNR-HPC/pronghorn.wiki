@@ -8,7 +8,7 @@ This guide has been written to help get you to to speed on what Pronghorn is and
 * The Videos section of this guide contains essential Linux training videos which, once completed, will get you proficient in using Linux.
 
 
-### Ideal job characteristics for distributed HPC computing
+### Ideal job characteristics for distributed computing
 
 * Your research workflow can be split into independent jobs.
 * Jobs can be run on a single processor, multiple processors, a compute node, or multiple compute nodes.

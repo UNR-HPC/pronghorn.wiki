@@ -1,1 +1,1 @@
-This page contains documentation regarding Pronghorn, the University of Nevada, Reno's High Performance Computing (HPC) cluster that is used mainly for research activities. For more information on this system please visit [Research Computing at the University of Nevada, Reno](http://rc.unr.edu)
+This page contains documentation regarding Pronghorn, the University of Nevada, Reno's High Performance Computing (HPC) cluster. For more information on this system please visit [Research Computing at the University of Nevada, Reno](http://rc.unr.edu)
